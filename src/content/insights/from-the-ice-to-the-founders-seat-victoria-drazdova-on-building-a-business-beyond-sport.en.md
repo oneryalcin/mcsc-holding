@@ -12,7 +12,7 @@ excerpt: A former professional figure skater, Victoria Drazdova went on to found
   thinks about AI and human expertise, and what she believes is still missing
   for athletes after competition.
 ---
-*Guest interview. MCSC Group has no business relationship with Victoria Drazdova or the companies mentioned in this interview. We are sharing her story because it speaks to themes that matter to our readers: life after sport, entrepreneurship and the role of technology in athlete development.*
+
 
 A former professional figure skater, Victoria Drazdova went on to found VSA, an online platform connecting athletes and performers with coaches worldwide. In this conversation, she talks about what elite sport taught her about running a company, why she decided to build her own business, how she thinks about AI and human expertise, and what she believes is still missing for athletes after competition.
 
@@ -162,4 +162,4 @@ I'm ambitious about the commercial side of business, of course, but I also want 
 
 That, for me, would be a very meaningful definition of success.
 
-*Disclaimer: This interview is published for informational purposes only. MCSC Group is not affiliated with, and has no commercial relationship with, VSA, Skate Assistant or Victoria Drazdova, and the publication does not constitute an endorsement or recommendation of any company, product or service. The views and figures expressed are those of the interviewee.*
+*Disclaimer: Guest interview. MCSC Group has no business relationship with Victoria Drazdova or the companies mentioned in this interview. We are sharing her story because it speaks to themes that matter to our readers: life after sport, entrepreneurship and the role of technology in athlete development.*
