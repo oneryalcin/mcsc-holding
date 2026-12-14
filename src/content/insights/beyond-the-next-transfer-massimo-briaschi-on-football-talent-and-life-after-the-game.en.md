@@ -21,7 +21,7 @@ A former professional footballer who played for Juventus, and a FIFA agent since
 
 — Among many things, it taught me how to handle the good moments and the bad ones, especially when you play for clubs as important as these. In general, knowing what it feels like after a lost match, a decisive mistake or media criticism is a big advantage you can offer your player. I also learned that, especially with young players, talent alone is not enough. You need solid habits, care for training and mental strength in the periods when you play less.
 
-![Massimo Briaschi (Juventus, 1984). ](/images/uploads/images-10.jpeg)
+![Massimo Briaschi (Juventus, 1984). ](/images/uploads/images-10.jpeg "Massimo Briaschi (Juventus, 1984). ")
 
 — **What led you from the pitch to the agent profession, and what made you decide to found Sport Consulting?**
 
@@ -49,7 +49,7 @@ Players' expectations have stayed more or less the same. First of all, they want
 
 My advice to young players is to realise that they are trying to become footballers, which is what 90% of boys dream of, so in this sense they are privileged. But getting there is not easy, and especially at the beginning, nobody gives you anything. It is the player who, through constant commitment, has to want to reach the top of the mountain he has to climb.
 
-![Massimo Briaschi (Juventus). ](/images/uploads/images-9.jpeg)
+![Massimo Briaschi (Juventus). ](/images/uploads/images-9.jpeg "Massimo Briaschi (Juventus). ")
 
 — **Representation usually focuses on the playing years. In your view, what is still missing in preparing players for life after football, for example in financial planning and education?**
 
