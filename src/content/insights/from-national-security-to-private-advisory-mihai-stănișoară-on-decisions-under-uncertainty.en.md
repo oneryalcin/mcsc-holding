@@ -12,15 +12,15 @@ excerpt: Engineer, academic, parliamentary policy-maker, defence strategist and
   pressure, discretion, sport and investment, and the opportunities in Romania
   and Central and Eastern Europe.
 ---
-Engineer, academic, parliamentary policy-maker, defence strategist and presidential adviser, Mihai Stănișoară has moved from public service to business. He is now General Manager of Solution Masters & Partners and has joined MCSC Group's network of advisors. He talks about decision-making under pressure, discretion, sport and investment, and the opportunities in Romania and Central and Eastern Europe.
+Engineer, academic, parliamentary policy-maker, defence strategist and presidential adviser, **Mihai Stănișoară** has moved from public service to business. He is now General Manager of Solution Masters & Partners and has joined MCSC Group's network of advisors. He talks about decision-making under pressure, discretion, sport and investment, and the opportunities in Romania and Central and Eastern Europe.
 
-— Your career spans engineering, academia, the Chamber of Commerce and Industry, Parliament, the Ministry of National Defence, presidential advisory and, today, business. Looking back, what is the common thread that connects these chapters?
+**— Your career spans engineering, academia, the Chamber of Commerce and Industry, Parliament, the Ministry of National Defence, presidential advisory and, today, business. Looking back, what is the common thread that connects these chapters?**
 
 — The fields are very different, but I think the thread is system design: looking at how an institution works and fixing what doesn't. As an engineer I learned to analyse and solve problems. In academia I passed knowledge on and did research. At the Chamber of Commerce and Industry I worked on regional economic development, in Parliament on policy, and at the Ministry of National Defence on national security and defence strategy. At the Presidency I advised and coordinated on defence and security, and today I direct business strategy.
 
 In every role I did the same three things. I turned strategy into execution, bridging the gap between a design on paper and what actually works on the ground. I made high-stakes decisions with limited resources, a lot of uncertainty and someone always watching. And I built, improved or led organisations so they could adapt when the market or the political environment changed. So I don't see these as different careers. It's one engineering-minded approach, applied to organisations of different sizes and complexity.
 
-— You moved from public service to the private sector. Which skills proved most transferable, and what did you have to learn again from scratch?
+**— You moved from public service to the private sector. Which skills proved most transferable, and what did you have to learn again from scratch?**
 
 — The biggest shift is from consensus to speed. In the public sector you are used to building agreement; in business you are expected to deliver fast and to turn a result into profit.
 
@@ -28,7 +28,7 @@ What carried over best was working with competing interests when you have no for
 
 Other things I had to learn from scratch. Public agencies manage cost centres and budgets; companies look at return on investment, margins and the cost of winning a customer. In government, procedural fairness and zero errors under public scrutiny come first, while in business you iterate quickly and accept calculated risks. A civil service career rests on tenure and standard evaluations, whereas in business you have to speak up about your own commercial results, and that did not come naturally to me. Negotiation is different as well: public procurement has rigid, transparent rules, and private deals mean flexible terms, relationships and creative structuring. Finally, a citizen has no other provider to turn to, but a customer does, so you have to win and keep them.
 
-— Few people have been responsible for decisions under the pressure of national security. What did that experience teach you about decision-making in uncertain conditions, and how do you apply it when advising private clients?
+**— Few people have been responsible for decisions under the pressure of national security. What did that experience teach you about decision-making in uncertain conditions, and how do you apply it when advising private clients?**
 
 — The first lesson is to separate signal from noise. In a fast-moving crisis, the first reports are usually incomplete, contradictory or biased. Experienced people look for independent confirmation, keep facts apart from assumptions and watch how their confidence changes over time.
 
@@ -38,7 +38,7 @@ Fourth, you have to watch for cognitive traps. Under stress, and when one person
 
 With executives, founders and family offices I use the same logic. We stress-test business plans, supply chains, reputation and capital allocation against sudden shocks: a regulatory change, a frozen market, an operational outage, a cyber incident. We agree on the triggers in advance, meaning when to pivot, hedge, pause or escalate, so nobody has to improvise in the middle of a crisis. We test assumptions calmly, so a leader sees the upside and the exposure before a big commitment. And in volatile periods we keep verified numbers apart from rumour and hype, which matters most when the stakes are personal or reputational.
 
-— Trust and discretion are essential both in security and in private advisory work. In your experience, how is trust built and protected in environments where confidentiality matters?
+**— Trust and discretion are essential both in security and in private advisory work. In your experience, how is trust built and protected in environments where confidentiality matters?**
 
 — Mostly through deliberate rules and consistent behaviour. Confidentiality is what these industries live on, so it has to be protected systematically.
 
@@ -46,15 +46,15 @@ First, the legal and structural side. Non-disclosure agreements and specific con
 
 Third, who you let in. You check people's professional history, references and personal integrity before they enter a sensitive environment, and you look for people who treat discretion as a matter of ethics, not just a workplace rule. And finally, reliability under pressure. If a client sees you stay calm and predictable in a stressful moment, they believe you will protect their information in an emergency. Trust also builds up gradually: each time you handle a small sensitive detail well, the client is more willing to trust you with the big ones.
 
-— You are General Manager of Solution Masters & Partners. Could you tell us what the company does today and who it works with?
+**— You are General Manager of Solution Masters & Partners. Could you tell us what the company does today and who it works with?**
 
 — Solution Masters & Partners is a management consulting and business mediation company. We work with companies in several sectors: the defence industry, energy, telecommunications and construction.
 
-— What led you to join MCSC Group's network of advisors, and what did you see in its model that convinced you?
+**— What led you to join MCSC Group's network of advisors, and what did you see in its model that convinced you?**
 
 — Several things. First, I wanted to keep learning: the role puts me in contact with the latest approaches in financial and management consultancy. Second, I work directly with experienced managers and advisers, and I can learn from them. Third, I believe in the model, and I think the company is well built. It also operates in a growing market, so my experience will become more valuable over time. And finally, the team culture matters to me: people can discuss ideas openly, admit mistakes and ask questions without fear of blame.
 
-— Your background includes extensive experience in government relations, defence and security policy, and institutional relations across Central and Eastern Europe and the Euro-Atlantic area. Where do you see this experience being most valuable to MCSC's clients?
+**— Your background includes extensive experience in government relations, defence and security policy, and institutional relations across Central and Eastern Europe and the Euro-Atlantic area. Where do you see this experience being most valuable to MCSC's clients?**
 
 — Family offices and institutional clients now see geopolitical risk as one of the main factors in preserving and allocating capital, and I think that is where my background helps most. Traditional analysts model economic data; someone from defence and policy models the behaviour of states. I can explain to a client how a change in NATO posture, EU defence industrial strategy, sanctions or a regional election will affect energy markets, supply chains, currencies and sovereign debt. I can also help stress-test portfolios against sudden shocks such as an escalating regional conflict, cyber attacks on critical infrastructure or a regulatory change in dual-use technology.
 
@@ -62,7 +62,7 @@ The second area is cross-border structuring. Wealthy families with businesses, p
 
 The third is trust with clients from CEE. The region has many first-generation entrepreneurs and people who have recently sold a business, and they are often sceptical of traditional Western banking relationships. Someone who has worked at a high institutional level in the region understands sovereign risk, the relationship between state and business, and regional history, so credibility comes quickly. Finally, there is the advisory work itself: closed-door roundtables under the Chatham House Rule on Euro-Atlantic security or transatlantic relations, and direct advice, as a kind of in-house geopolitical counsel, to family office clients with businesses in manufacturing, energy, logistics or technology who need to work with governments when they expand into or out of CEE.
 
-— MCSC works with athletes, clubs, investors and families whose interests often cross borders. How do institutional frameworks and government relations affect sports organisations and international investors in practice?
+**— MCSC works with athletes, clubs, investors and families whose interests often cross borders. How do institutional frameworks and government relations affect sports organisations and international investors in practice?**
 
 — Sport operates under two sets of rules at once: the laws of sovereign states and the rules of autonomous international federations. This determines how sports organisations govern themselves and how investors can put money in.
 
@@ -70,7 +70,7 @@ For organisations, the structure is a pyramid: local clubs, national federations
 
 For investors, whether private equity, family offices or sovereign funds, the effect is just as big. There are limits on how much of a club you can own and how you exercise control: Germany's 50+1 rule, league bans on multi-club ownership in the same competition, owners' and directors' tests. So deals often go through holding companies, minority stakes or commercial-rights vehicles instead of a full buyout. Financial sustainability rules, such as UEFA's, and salary caps mean an owner cannot simply pour in unlimited money to buy success, so the focus moves to commercial revenue, academies and media rights. State-backed investors, such as Gulf sovereign funds, turn acquisitions into geopolitical transactions, and approvals can be delayed or blocked by diplomatic disputes, human-rights scrutiny or national-security reviews. On the other hand, good government relations in emerging sports markets can open the way to subsidised infrastructure, favourable broadcasting rules and local sponsorships. Exit is also limited: a league must approve any change of control, so you cannot just sell to the highest bidder, and timing and valuation depend on regulatory vetting and media-rights cycles.
 
-— For international entrepreneurs and investors looking at Romania and the wider CEE region, what are the main opportunities, and what do they most often underestimate?
+**— For international entrepreneurs and investors looking at Romania and the wider CEE region, what are the main opportunities, and what do they most often underestimate?**
 
 — Romania and the wider CEE region combine EU regulatory stability, a good position for near-shoring and fast-growing digital and industrial sectors. The mistake many newcomers make is to treat the region as one cheap extension of Western Europe.
 
@@ -78,7 +78,7 @@ The opportunities are many. As Western European manufacturers shorten their supp
 
 What investors tend to underestimate is first of all wages and competition for talent. People expect very low labour costs, but salaries for senior engineers, finance specialists and bilingual managers in Bucharest, Cluj or Prague have moved quickly towards Western levels, and global tech companies compete hard for the best graduates. Taxes can also surprise them. Romania's corporate tax of 16% is competitive, but governments in the region often change fiscal rules in the middle of the year, add sector-specific taxes or adjust micro-enterprise thresholds to manage deficits. Bureaucracy is another one: EU membership does not mean Western speed, and building permits, grid connections and environmental approvals can delay a project by months or years without good local counsel. Then there is fragmentation. Poland, Romania, Hungary and the Baltics differ in consumer behaviour, procurement norms, language and payment habits, and even Bucharest and Romania's secondary cities are different markets. Lastly, outside the main hubs, roads and railways are still weak, which affects delivery times and freight costs, even though fibre internet is among the best in the world.
 
-— Looking ahead, what would you like to achieve together with MCSC, and what advice would you give to professionals who want to build a long-term career that bridges the public and private sectors?
+**— Looking ahead, what would you like to achieve together with MCSC, and what advice would you give to professionals who want to build a long-term career that bridges the public and private sectors?**
 
 — Working with an advisory group like MCSC goes beyond building a portfolio. It can give clients a long-term framework for preserving and growing capital. I see five things we can achieve together. First, a coordinated view of the whole balance sheet, where tax-aware allocation, liquidity, estate structuring and liabilities support each other and are not handled separately. Second, access to opportunities usually unavailable to private individuals, such as private credit, venture capital, infrastructure and co-investments. Third, discipline during market cycles: clear governance and rebalancing rules agreed in advance stop people from making emotional decisions when markets are volatile. Fourth, multi-generational and philanthropic structures, such as governance charters, donor-advised funds and family offices, that connect capital to the family's values. And fifth, scenario modelling that tests how wealth would hold up under new tax regimes, inflation shocks, concentrated equity positions or a business exit.
 
