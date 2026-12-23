@@ -25,6 +25,5 @@ A message from our Founder & Managing Partner **Gian Marco Gilardi** to clients,
 >
 > A very happy Christmas and new year to all of you."
 
-*
 **Gian Marco Gilardi**
-Founder & Managing Partner, MCSC Group*
+Founder & Managing Partner, MCSC Group
